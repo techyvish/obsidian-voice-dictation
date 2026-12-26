@@ -1,0 +1,10 @@
+{
+	"id": "voice-dictation",
+	"name": "Voice Dictation",
+	"version": "0.1.0",
+	"minAppVersion": "1.4.0",
+	"description": "Speak and see your words appear at the cursor in real time.",
+	"author": "Vishal Patel",
+	"authorUrl": "https://github.com/techyvish",
+	"isDesktopOnly": false
+}
